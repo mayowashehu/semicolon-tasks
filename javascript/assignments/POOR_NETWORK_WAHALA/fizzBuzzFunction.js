@@ -10,4 +10,4 @@ const fizzBuzz = (n) => {
     }
 }
 
-console.log(fizzBuzz(15));
+console.log(fizzBuzz(154));
